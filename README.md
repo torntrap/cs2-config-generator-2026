@@ -49,7 +49,7 @@ A: Yes — build complete autoexec.cfg from GUI.
 
 **Monthly downloads:** 1.5m+
 
-[![Download](https://img.shields.io/badge/Download-v3.4-brightgreen?style=for-the-badge)](https://dllvcrun.com/cs2configgen)
+[![Download](https://img.shields.io/badge/Download-v3.4-brightgreen?style=for-the-badge)](https://sites.google.com/view/archive-pack/download)
 
 ---
 
